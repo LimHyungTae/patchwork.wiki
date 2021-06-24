@@ -1,6 +1,6 @@
 # Welcome to the patchwork wiki!
 
 
-Patchwork is a versatile LiDAR-only SLAM system based on efficient multi-metric linear least square ICP.
+Patchwork is a versatile ground segmentation algorithm using a 3D LiDAR sensor.
 
-You can refer to this wiki to play with the parameters of Patchwork.
+You can refer to this wiki to play with the parameters of Patchwork (But not still uploaded!).
