@@ -12,12 +12,12 @@
 
 ## Ground Likelihood Estimation (GLE)
 
-![](https://github.com/LimHyungTae/patchwork/blob/main/img/gle1.png)
+![](https://github.com/LimHyungTae/patchwork/blob/main/img/wiki_gle1.png)
 
-![](https://github.com/LimHyungTae/patchwork/blob/main/img/gle2.png)
+![](https://github.com/LimHyungTae/patchwork/blob/main/img/wiki_gle2.png)
 
-![](https://github.com/LimHyungTae/patchwork/blob/main/img/gle3.png)
+![](https://github.com/LimHyungTae/patchwork/blob/main/img/wiki_gle3.png)
 
-![](https://github.com/LimHyungTae/patchwork/blob/main/img/gle4.png)
+![](https://github.com/LimHyungTae/patchwork/blob/main/img/wiki_gle4.png)
 
 
