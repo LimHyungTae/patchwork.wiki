@@ -3,6 +3,6 @@
 
 Patchwork is a versatile ground segmentation algorithm using a 3D LiDAR sensor.
 
-You can refer to this wiki to play with the parameters of Patchwork (But not still uploaded!).
+This wiki provides motivation, methodology, and guidelines of the parameters in your own environments.
 
-![](https://github.com/LimHyungTae/patchwork/blob/main/img/wiki_test.png)
+![](https://github.com/LimHyungTae/patchwork/blob/main/img/wiki_overview.PNG)
