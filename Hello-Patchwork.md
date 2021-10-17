@@ -1,4 +1,4 @@
-# Welcome to the patchwork wiki!
+# Welcome to the Patchwork Wiki!
 
 
 Patchwork is a versatile ground segmentation algorithm using a 3D LiDAR sensor.
